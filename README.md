@@ -94,3 +94,11 @@ align="right" → Paragraf rata kanan.
   3. Ke situs eksternal Google.
 - <hr> → Membuat garis horizontal sebagai pemisah.
 ```
+## Hasil Praktikum
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/Tag%20HTML%20Dasar1.png)
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/Tag%20HTML%20Dasar2.png)
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/Tag%20HTML%20Dasar3.png)
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/Tag%20HTML%20Dasar4.png)
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/Tag%20HTML%20Dasar5.png)
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/Tag%20HTML%20Dasar6.png)
+![foto](https://github.com/Manueljds2311105/foto/blob/ad9eb51bc13392c66be19f6e28d17cd909479f6b/lab1_tag_dasar.html.png)
